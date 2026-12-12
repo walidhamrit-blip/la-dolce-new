@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&family=Manrope:wght@400;500;600&display=swap');
+@import "tailwindcss";
+:root {
+  --cream: #FFFBF5;
+  --paper: #FFF8EE;
+  --ink: #1A0E1A;
+  --burgundy: #4A0F2A;
+  --burgundy-light: #6B1A3A;
+  --gold: #C9A96E;
+  --gold-light: #E8D5B5;
+  --turquoise: #0EB8C9;
+  --muted: #8B7E74;
+}
+* { font-variant-ligatures: common-ligatures; }
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background: var(--cream);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+}
+.font-display { font-family: 'Playfair Display', serif; }
+.font-serif { font-family: 'Cormorant Garamond', serif; }
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-thumb { background: #C9A96E; border-radius: 999px; }
+::-webkit-scrollbar-track { background: #FFFBF5; }
